@@ -1,0 +1,165 @@
+/* =================================
+   FOOTER
+================================= */
+.footer-full {
+    background: #000;
+    color: #fff;
+}
+
+
+/* =================================
+   FOOTER MAIN SECTION
+================================= */
+
+.footer-section-parent {
+    background: #000;
+}
+
+
+/* =================================
+   LOGO
+================================= */
+
+.footer-apna-super-baazaar-main-heading-img-logo {
+    background: var(--dark-to-light-background);
+}
+
+
+/* =================================
+   ABOUT HEADING
+================================= */
+
+.footer-apna-super-baazaar-main-heading {
+    font-size: clamp(17px, 1.4vw, 20px);
+}
+
+
+/* =================================
+   ABOUT DESCRIPTION
+================================= */
+
+.footer-apna-super-baazaar-main-heading-para {
+    color: var( --light-para-color);
+    font-weight:700;
+    font-size: clamp(13px, 1vw, 15px);
+    line-height: 1.6;
+}
+
+
+/* =================================
+   FOOTER COLUMN HEADINGS
+================================= */
+
+.footer-quick-links-item-heading,
+.footer-categories-links-item-heading,
+.footer-contact-item-heading {
+    font-size: clamp(14px, 1.1vw, 16px);
+    letter-spacing: 0.5px;
+}
+
+
+/* =================================
+   FOOTER LINKS
+================================= */
+
+.footer-quick-links-data-item,
+.footer-categories-links-data-item {
+    color: var( --light-para-color);
+    font-size: clamp(13px, 1vw, 15px);
+    text-decoration:none;
+    font-weight:700;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+    .footer-quick-links-data-item:hover,
+    .footer-categories-links-data-item:hover {
+        background: var(--dark-to-light-textcolor);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        transform: translateX(3px);
+    }
+
+
+/* =================================
+   CONTACT
+================================= */
+
+.footer-contact-data-para {
+    color: var( --light-para-color);
+    font-weight:700;
+    font-size: clamp(13px, 1vw, 15px);
+    line-height: 1.5;
+    transition: color 0.25s ease;
+}
+
+.footer-contact-data-container:hover .footer-contact-data-para {
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+
+/* =================================
+   SOCIAL ICONS
+================================= */
+
+.footer-apna-super-baazaar-main-heading-img-main-container {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+    .footer-apna-super-baazaar-main-heading-img-main-container:hover {
+        transform: translateY(-3px);
+        background: var(--dark-to-light-background);
+    }
+
+
+/* =================================
+   COPYRIGHT
+================================= */
+
+.copyright-section-parent {
+    background: #000;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+.copyright-text,
+.copyright-link {
+    color: #fff;
+    font-size: clamp(12px, 0.9vw, 14px);
+}
+
+
+.copyright-link {
+    transition: color 0.25s ease;
+}
+
+    .copyright-link:hover {
+        background: var(--dark-to-light-textcolor);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+
+/* =================================
+   GO TO TOP BUTTON
+================================= */
+
+.fix-button {
+    background: var(--dark-to-light-background);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+    .fix-button:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+    }
+/*.head-nav {
+    background: #7fb2fe;
+}*/
