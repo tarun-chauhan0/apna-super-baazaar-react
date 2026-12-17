@@ -1,0 +1,156 @@
+/* =========================
+   HERO BANNER SECTION
+========================= */
+.signup-hero-section {
+    min-height: 200px; /* Expands height for proper breathing room */
+    background-color: #0f172a; /* Fallback dark background while image loads */
+}
+
+.signup-hero-img {
+    filter: brightness(0.9);
+}
+
+/* Dark Gradient Overlay for Maximum Readability */
+.signup-hero-overlay {
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.45) 0%, rgba(15, 23, 42, 0.65) 100%);
+    z-index: 1;
+}
+
+/* Hero Typography */
+.signup-hero-heading {
+    font-size: clamp(28px, 3.5vw, 40px);
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+}
+
+.signup-hero-para {
+    font-size: clamp(14px, 1.2vw, 16px);
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 580px;
+}
+/*breadcrumb*/
+
+
+.breadcrumb-container a {
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-decoration: none;
+}
+
+.breadcrumb-container span {
+    color: var(--light-para-color);
+}
+
+
+/* =========================
+   SIGN UP CARD SECTION
+========================= */
+.log-card-section {
+    background-color: var(--background-body-color, #f8fafc);
+}
+
+.sig-card-wrapper {
+    min-height: 480px;
+}
+
+/* Image Gradient Tint Overlay */
+.log-card-overlay {
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.55) 0%, rgba(15, 23, 42, 0.8) 100%);
+    z-index: 1;
+}
+
+/* Text Overlay Typography */
+.log-card-text-heading {
+    font-size: clamp(26px, 2.8vw, 36px);
+    line-height: 1.2;
+}
+
+.log-card-text-para {
+    font-size: clamp(13.5px, 1.1vw, 15px);
+    color: rgba(255, 255, 255, 0.88);
+}
+
+/* Form Input Control States */
+.cnt-card-taxt-label,
+.log-card-link-input-data-label {
+    font-size: 14px;
+    color: #334155;
+}
+
+.log-card-link-input-data-input {
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 14.5px;
+    border: 1px solid #cbd5e1;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .log-card-link-input-data-input:focus {
+        border-color: var(--dark-green, #16a34a);
+        box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+    }
+
+/* Primary Signup Action Button */
+.signup-button {
+    background: var(--dark-to-light-background, #16a34a);
+    color: #ffffff;
+    font-size: 15px;
+    height: 46px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+    .signup-button:hover {
+        background: var(--dark-green, #15803d);
+        transform: translateY(-1px);
+    }
+
+/* "OR" Divider Lines */
+.division-or-container .line {
+    height: 1px;
+    background-color: #e2e8f0;
+}
+
+.division-or {
+    font-size: 12px;
+    font-weight: 600;
+    color: #94a3b8;
+}
+
+/* Secondary Social Buttons */
+/*.sing-with-google-link {
+    background-color: #ffffff;
+    color: #334155;
+    border-color: #e2e8f0 !important;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+    .sing-with-google-link:hover {
+        background-color: #f8fafc;
+        border-color: #cbd5e1 !important;
+    }*/
+
+.signin-text-link {
+    color: var(--dark-green, #16a34a);
+}
+
+    .signin-text-link:hover {
+        color: var(--dark-green-hover, #15803d);
+        text-decoration: underline !important;
+    }
+
+/* Preserved Validation JS Error Styling */
+.cnt-card-text-data-container span,
+.log-card-link-input-data-container span {
+    color: #dc2626;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 2px;
+}
+
+.show-error {
+    color: #16a34a;
+    font-size: 15px;
+    font-weight: 600;
+}

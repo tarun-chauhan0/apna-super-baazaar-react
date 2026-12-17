@@ -1,0 +1,306 @@
+/* =========================
+   SHOP BANNER SECTION
+========================= */
+.s-banner-section {
+    width: 100%;
+    min-height: clamp(140px, 18vh, 200px);
+    overflow: hidden;
+}
+
+.s-banner-bg-img {
+    height: clamp(140px, 18vh, 200px);
+       
+}
+
+/* Subtle Overlay to Keep Text Crisp */
+.s-banner-overlay {
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 1;
+}
+
+/* Typography Scaling */
+.s-banner-text-heading {
+    font-size: clamp(22px, 3.2vw, 36px);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+}
+
+.s-banner-text-para {
+    font-size: clamp(13px, 1.1vw, 16px);
+    line-height: 1.4;
+    color: #ffffff;
+}
+/*.s-banner-taxt-heading {
+    background: var( --dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}*/
+
+/*breadcrumb*/
+
+
+.breadcrumb-container a {
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-decoration: none;
+}
+
+.breadcrumb-container span {
+    color: var(--light-para-color);
+}
+
+
+/* =========================
+   CATEGORY FILTER BAR
+========================= */
+.pro-name-container {
+    scrollbar-width: none; /* Hide scrollbars on Firefox */
+    -ms-overflow-style: none; /* Hide scrollbars on IE/Edge */
+}
+
+    .pro-name-container::-webkit-scrollbar {
+        display: none; /* Hide scrollbars on Chrome/Safari */
+    }
+
+.pro-name-link {
+    text-decoration: none;
+    background: var(--dark-to-light-background);
+    color: #ffffff;
+    min-width: clamp(100px, 8vw, 120px);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(13px, 0.95vw, 15px);
+    border: 1px solid transparent;
+    transition: all 0.25s ease;
+}
+
+    /* Hover State */
+    .pro-name-link:hover {
+        background: var(--background-body-color);
+        color: var(--dark-to-light-textcolor);
+        border-color: var(--dark-to-light-textcolor);
+        transform: translateY(-2px);
+    }
+
+    /* Active Category Pill Highlight */
+    .pro-name-link.active {
+        background: var(--background-body-color);
+        color: var(--dark-to-light-textcolor);
+        border-color: var(--dark-to-light-textcolor);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+/* =========================
+   PRODUCT CARD SECTION
+========================= */
+.pro-card-section {
+    background: var(--background-body-color);
+    padding-top: 3rem !important; /* Prevents top cards from clipping */
+    padding-bottom: 4rem !important; /* Space above floating elements */
+}
+
+.pro-card {
+    border-color: rgba(0, 0, 0, 0.08) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    row-gap:12px;
+   
+}
+
+    .pro-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08) !important;
+    }
+
+/* Image Aspect Ratio Control */
+.pro-card-img-wrapper {
+    aspect-ratio: 1 / 1;
+    background: var(--light-green-para);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pro-card-img {
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.pro-card:hover .pro-card-img {
+    transform: scale(1.05);
+}
+
+/* Typography & Text Colors */
+.pro-card-heading {
+    font-size: clamp(14px, 1.1vw, 16px);
+    color: #334155; /* Soft dark slate for title */
+}
+
+.pro-card-star-container {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+    .pro-card-star-container i {
+        font-size: 13px;
+        color: #f59e0b; /* Amber gold for star icon */
+    }
+
+.pro-card-star-text {
+    font-size: 13px;
+    color: #64748b; /* Muted slate gray for rating score */
+}
+
+.pro-card-currency {
+    color: #16a34a; /* Vibrant emerald green for currency symbol */
+    font-size: clamp(14px, 1.1vw, 16px);
+}
+
+.pro-card-rate-text {
+    color: #16a34a; /* Vibrant emerald green for price numbers */
+    line-height: 1;
+}
+
+.pro-card-rate-unit {
+    color: #64748b; /* Darker slate gray for better contrast */
+    font-size: 13px;
+    font-weight: 400;
+}
+
+/* Button Refinement (Untouched) */
+.pro-card-btn {
+    font-size: clamp(12px, 0.9vw, 14px);
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+/* =========================
+   LOAD MORE BUTTON SECTION
+========================= */
+.load-button-link {
+    background: var(--dark-to-light-background, #16a34a);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .load-button-link:hover {
+        color: var(--dark-green, #15803d);
+        background: var(--light-green-para, #dcfce7);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+/* Refresh Icon Spin Animation on Hover */
+.load-button-img {
+    transition: transform 0.4s ease;
+    object-fit: contain;
+}
+
+.load-button-link:hover .load-button-img {
+    transform: rotate(180deg);
+}
+/* =========================
+   FEATURES HIGHLIGHT SECTION
+========================= */
+.fhs-card-section {
+    background: var(--background-body-color, #f8fafc);
+}
+
+.fhs-card {
+    border-color: rgba(0, 0, 0, 0.08) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+    .fhs-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06) !important;
+    }
+
+/* Rounded Icon Badge Wrapper */
+.fhs-icon-wrapper {
+    width: 48px;
+    height: 48px;
+    background: var(--dark-to-light-background);
+    border: 1px solid #dcfce7;
+}
+
+.fhs-card-img {
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.fhs-card:hover .fhs-card-img {
+    transform: scale(1.1);
+}
+
+/* Typography Colors */
+.fhs-card-heading {
+    font-size: clamp(15px, 1.2vw, 17px);
+    color: #334155; /* Soft dark slate heading */
+}
+
+.fhs-card-para {
+    font-size: 13.5px;
+    color: #64748b; /* Readable muted slate body text */
+    line-height: 1.4;
+}
+
+
+/* =========================
+   NEWSLETTER SUBSCRIBE SECTION
+========================= */
+.add-mail-container {
+    background: var(--dark-to-light-background, #16a34a);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* Typography Refinement */
+.add-mail-heading {
+    font-size: clamp(22px, 2.2vw, 32px);
+    line-height: 1.25;
+}
+
+.add-mail-para {
+    font-size: clamp(14px, 1.1vw, 16px);
+    color: rgba(255, 255, 255, 0.88);
+}
+
+/* Form Input Styling */
+.add-mail-main-input {
+    border-radius: 10px;
+    font-size: 14.5px;
+    height: 48px;
+    background-color: #ffffff;
+    color: #1e293b;
+}
+
+    .add-mail-main-input::placeholder {
+        color: #94a3b8;
+    }
+
+    .add-mail-main-input:focus {
+        box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.35) !important;
+    }
+
+/* Subscribe Button Adjustment */
+.add-mail-main-button {
+    height: 48px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+    .add-mail-main-button:hover {
+        transform: translateY(-1px);
+        opacity: 0.95;
+    }

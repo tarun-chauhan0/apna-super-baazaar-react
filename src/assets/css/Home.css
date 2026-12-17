@@ -1,0 +1,1228 @@
+/* =========================
+   HERO SECTION
+========================= */
+.hero-section {
+    width: 100%;
+    background: var(--background-body-color);
+}
+
+/* =========================
+   HERO MAIN IMAGE CONTAINER
+========================= */
+.hero-main-img {
+    width: 100%;
+    max-width: 600px;
+    max-height: 500px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* =========================
+   HERO IMAGE
+========================= */
+.hero-section-image {
+    width: 100%;
+    height: clamp(320px, 40vw, 500px);
+    object-fit: cover;
+    display: block;
+}
+
+/* =========================
+   MAIN HEADING
+========================= */
+.hero-section-heading-data {
+    font-size: clamp(34px, 4vw, 64px);
+    line-height: 1.15;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: -0.02em;
+}
+
+/* =========================
+   GRADIENT HEADING
+========================= */
+.hero-section-heading-data-part2 {
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+.hero-section-para-data {
+    color: var(--light-para-color);
+    font-size: clamp(15px, 1.2vw, 18px);
+    line-height: 1.6;
+    font-weight: 600; /* Increased for better structural visibility */
+    max-width: 580px;
+    margin: 0;
+}
+
+/* =========================
+   HERO BADGE
+========================= */
+.hero-section-span-data {
+    background: var(--light-green-para);
+    width: fit-content;
+    max-width: 100%;
+    font-size: clamp(13px, 1vw, 14px);
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+/* =========================
+   BUTTON STYLES & UNIFICATION
+========================= */
+.hero-section-button-container {
+    width: auto;
+}
+
+
+
+/* =========================
+   FEATURES
+========================= */
+.hero-section-features-container {
+    width: 100%;
+}
+
+.hero-section-features-link {
+    font-size: clamp(13px, 1vw, 14px);
+    font-weight: 600;
+}
+
+/* =========================
+   FLOATING TAGS
+========================= */
+.h-tag {
+    background: var(--background-body-color);
+    animation: float 3s ease-in-out infinite;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    z-index: 2;
+    backdrop-filter: blur(4px);
+}
+
+/* =========================
+   FLOATING TAG TEXT
+========================= */
+.hero-section-image-tag-box-para,
+.hero-section-image-tag2-text-para {
+    font-size: clamp(12px, 1vw, 14px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.hero-section-image-tag-box-span,
+.hero-section-image-tag2-text-span {
+    font-size: clamp(11px, 0.9vw, 13px);
+    font-weight: 600;
+    line-height: 1.2;
+    display: block;
+}
+
+/* =========================
+   FLOATING TAG ICONS
+========================= */
+.hero-section-image-tag2-img {
+    width: clamp(18px, 2vw, 22px);
+    height: clamp(18px, 2vw, 22px);
+    object-fit: contain;
+}
+
+/* =========================
+   FLOAT ANIMATION
+========================= */
+@keyframes float {
+    0% {
+        transform: translateY(-3px);
+    }
+
+    50% {
+        transform: translateY(3px);
+    }
+
+    100% {
+        transform: translateY(-3px);
+    }
+}
+/* =========================
+   BENEFITS CARD
+========================= */
+.benefits-card {
+    min-height: 180px;
+    background: var(--background-body-color);
+    box-sizing: border-box;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+    /* =========================
+   BENEFITS ICON
+========================= */
+    .benefits-card img {
+        background: var(--dark-to-light-background);
+        object-fit: contain;
+        box-sizing: content-box;
+    }
+
+    /* =========================
+   BENEFITS HEADING
+========================= */
+    .benefits-card h3 {
+        font-size: clamp(17px, 1.3vw, 19px);
+        line-height: 1.25;
+        background: var(--dark-to-light-textcolor);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    /* =========================
+   BENEFITS DESCRIPTION
+========================= */
+    .benefits-card p {
+        color: var(--light-para-color);
+        font-size: clamp(13px, 0.95vw, 14px);
+        line-height: 1.5;
+        font-weight: 600; /* Increased weight for crisp legibility */
+        max-width: 260px;
+    }
+/* =========================
+   CATEGORY SECTION
+========================= */
+.category-section-parent {
+    background: var(--background-body-color);
+}
+
+/* =========================
+   CATEGORY SECTION HEADING
+========================= */
+.category-section-text-span {
+    background: var(--light-green-para);
+    padding: 6px 16px;
+    font-size: clamp(12px, 1vw, 14px);
+    line-height: 1.2;
+    letter-spacing: 0.05em;
+}
+
+.category-section-text-heading {
+    font-size: clamp(28px, 3vw, 42px);
+    line-height: 1.15;
+}
+
+.category-section-text-para {
+    color: var(--light-para-color);
+    font-size: clamp(14px, 1.1vw, 17px);
+    line-height: 1.5;
+    font-weight: 600; /* Increased for legibility */
+}
+
+/* =========================
+   CATEGORY IMAGE CONTAINER
+========================= */
+.category-img-container {
+    height: clamp(150px, 16vw, 190px);
+    width: 100%;
+    position: relative;
+}
+
+.category-section-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: var(--light-green-para);
+    display: block;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* =========================
+   CATEGORY TEXT CONTAINER
+========================= */
+.category-text-container {
+    min-height: 120px;
+    box-sizing: border-box;
+}
+
+/* =========================
+   CARD HEADING
+========================= */
+.category-section-card-heading {
+    font-size: clamp(15px, 1.2vw, 18px);
+    line-height: 1.3;
+    font-weight: 700;
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* =========================
+   SHOP NOW LINK & ARROW
+========================= */
+.category-section-card-para {
+/*    display:flex;
+    justify-content:center;
+    align-items:center;*/
+/*    color: white;*/
+/*    background: var( --dark-to-light-background);*/
+/*    padding: 10px 12px;*/
+/*    height: 28px;*/
+/*    width: 220px;*/
+/*    border-radius: px;*/
+    font-size: clamp(12px, 1vw, 14px);
+    line-height: 1;
+}
+
+    .category-section-card-para i {
+        font-size: 13px;
+        transition: transform 0.25s ease-in-out, color 0.25s ease-in-out;
+    }
+
+/* =========================
+   CARD HOVER STATES
+========================= */
+.category-section-card-link:hover .category-section-card-img {
+    transform: scale(1.05);
+}
+
+.category-section-card-link:hover .category-section-card-para i {
+    transform: translateX(4px);
+}
+
+.category-section-card-link:hover .category-section-card-para {
+   background:white;
+   color:green;
+   border:1px solid green;
+}
+
+/* =========================
+   WHY US SECTION
+========================= */
+.why-us-section-parent {
+    width: 100%;
+}
+
+.why-us-section {
+    max-width: 1400px;
+}
+
+/* =========================
+   IMAGE
+========================= */
+.why-us-img-container {
+    height: 100%;
+    min-height: 400px;
+}
+
+.why-us-img-main {
+    width: 100%;
+    height: clamp(380px, 38vw, 540px);
+    object-fit: cover;
+    display: block;
+}
+
+/* =========================
+   TEXT INTRO
+========================= */
+.why-us-taxt-upper-data-span {
+    background: var(--light-green-para);
+    padding: 6px 16px;
+    width: fit-content;
+    font-size: clamp(12px, 1vw, 14px);
+    line-height: 1.2;
+    letter-spacing: 0.05em;
+}
+
+.why-us-text-upper-data-heading {
+    font-size: clamp(30px, 3.5vw, 48px);
+    line-height: 1.15;
+}
+
+.why-us-text-upper-data-para {
+    color: var(--light-para-color);
+    font-size: clamp(14px, 1.1vw, 17px);
+    line-height: 1.6;
+    font-weight: 600; /* Increased for contrast */
+    max-width: 600px;
+}
+
+/* =========================
+   WHY US CARDS
+========================= */
+.why-us-text-card-data-main-container {
+    background: var(--background-body-color);
+    min-height: 72px;
+    box-sizing: border-box;
+}
+
+/* =========================
+   NUMBER CIRCLE
+========================= */
+.why-us-text-card-data-main-count-container {
+    color: var(--dark-green);
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    background: var(--light-green-para);
+}
+
+.why-us-text-card-data-main-count {
+    font-size: 15px;
+    line-height: 1;
+}
+
+/* =========================
+   CARD HEADING
+========================= */
+.why-us-text-card-data-main-data-heading {
+    font-size: clamp(15px, 1.2vw, 18px);
+    line-height: 1.35;
+    font-weight: 700;
+}
+
+/* =========================
+   CARD DESCRIPTION
+========================= */
+.why-us-text-card-data-main-container p {
+    color: var(--light-para-color);
+    font-size: clamp(12px, 1vw, 14px);
+    line-height: 1.5;
+    font-weight: 600; /* Increased weight for legibility */
+}
+
+/* =========================
+   CARD CONTENT
+========================= */
+.why-us-text-card-data-main-data-container {
+    min-width: 0;
+}
+/* =========================
+   HOW IT WORKS SECTION
+========================= */
+.how-work-section-parent {
+    width: 100%;
+    background: var(--background-body-color);
+}
+
+/* =========================
+   SECTION BADGE
+========================= */
+.how-work-text-span {
+    background: var(--light-green-para);
+    padding: 6px 16px;
+    width: fit-content;
+    font-size: clamp(12px, 1vw, 14px);
+    line-height: 1.2;
+    letter-spacing: 0.05em;
+}
+
+/* =========================
+   SECTION HEADING
+========================= */
+.how-work-text-heading {
+    font-size: clamp(28px, 3.2vw, 42px);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+}
+
+/* =========================
+   SECTION DESCRIPTION
+========================= */
+.how-work-text-para {
+    color: var(--light-para-color);
+    font-size: clamp(14px, 1.1vw, 17px);
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+/* =========================
+   CARD & CONTAINER
+========================= */
+.how-work-card {
+    background: var(--dark-to-light-background);
+    color: #ffffff;
+    min-height: 220px;
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+    .how-work-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12) !important;
+    }
+
+/* =========================
+   CARD ICON
+========================= */
+.how-work-card-data-img {
+    background: #ffffff;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    box-sizing: border-box;
+}
+
+/* =========================
+   CARD HEADING & TEXT
+========================= */
+.how-work-card-data-heading {
+    font-size: clamp(17px, 1.3vw, 21px);
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.how-work-card-data-para {
+    font-size: clamp(13px, 1vw, 14.5px);
+    line-height: 1.55;
+    font-weight: 400;
+    opacity: 0.92;
+    max-width: 300px;
+    margin-top: 4px !important;
+}
+
+/* =========================
+   STEP BADGE NUMBER
+========================= */
+.how-work-card-number-container {
+    position: absolute;
+    z-index: 10;
+    top: 12px;
+    right: 12px;
+    color: #000000;
+    background: #FF9F00;
+    border-radius: 50%;
+    height: 42px;
+    width: 42px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.how-work-card-number {
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+/* =========================
+   FEEDBACK SECTION
+========================= */
+.feedback-section-parent {
+    width: 100%;
+}
+
+/* =========================
+   SECTION HEADING
+========================= */
+.feedback-text-span {
+    background: var(--light-green-para);
+    padding: 6px 16px;
+    width: fit-content;
+    font-size: clamp(12px, 1vw, 14px);
+    line-height: 1.2;
+    letter-spacing: 0.05em;
+}
+
+.feedback-text-heading {
+    font-size: clamp(28px, 3vw, 42px);
+    line-height: 1.15;
+}
+
+.feedback-text-para {
+    color: var(--light-para-color);
+    font-size: clamp(14px, 1.1vw, 17px);
+    line-height: 1.5;
+    font-weight: 600; /* Increased for legibility */
+}
+
+/* =========================
+   FEEDBACK CARD
+========================= */
+
+/*.feedback-card-container{
+
+}*/
+
+
+.feedback-main-card {
+    min-height: 235px;
+    /*    max-height:250px;*/
+    min-width: 270px;
+    background: #ffffff;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+    transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+}
+
+/* =========================
+   STAR & RATING
+========================= */
+.fa-star {
+    color: #ffa500;
+    font-size: clamp(12px, 1vw, 14px);
+}
+
+.feedback-card-data-upper-ratting-data-span {
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 700;
+    font-size: clamp(12px, 1vw, 14px);
+    line-height: 1;
+}
+
+.feedback-card-data-upper-rating-img {
+    object-fit: contain;
+    opacity: 0.7;
+}
+
+/* =========================
+   REVIEW TEXT
+========================= */
+.feedback-card-data-upper-ratting-para {
+    font-size: clamp(13px, 1vw, 14px);
+    line-height: 1.6;
+    color: #333333;
+}
+
+/* =========================
+   CUSTOMER AVATAR & NAME
+========================= */
+.feedback-card-data-lower-span {
+    background: var(--dark-to-light-background);
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feedback-card-data-lower-data-heading {
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: clamp(14px, 1.1vw, 16px);
+    line-height: 1.3;
+}
+
+.feedback-card-data-lower-data-para {
+    color: var(--light-para-color);
+    font-size: clamp(11px, 0.9vw, 13px);
+    line-weight: 600;
+}
+/* =========================
+   PERSONAL ASSISTANCE
+========================= */
+.personal-assistance-section-parent {
+    width: 100%;
+    background: var(--background-body-color);
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+.personal-assistance-section-card-container {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* =========================
+   PERSONAL ASSISTANCE BADGE
+========================= */
+.personal-assistance-text-head-container {
+    width: fit-content;
+    padding: 6px 16px;
+    background: var(--light-green-para);
+    line-height: 1.2;
+}
+
+.personal-assistance-text-head-span {
+    font-size: clamp(12px, 1vw, 14px);
+    letter-spacing: 0.03em;
+}
+
+.personal-assistance-text-head-img {
+    object-fit: contain;
+}
+
+/* =========================
+   HEADING
+========================= */
+.personal-assistance-text-heading {
+    font-size: clamp(28px, 3.5vw, 46px);
+    line-height: 1.15;
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+.personal-assistance-text-para {
+    color: var(--light-para-color);
+    font-size: clamp(14px, 1.1vw, 17px);
+    line-height: 1.6;
+    font-weight: 600; /* Enhanced legibility */
+    max-width: 650px;
+}
+
+/* =========================
+   BUTTON CONTAINER & ICONS
+========================= */
+.personal-assistance-button-container {
+    flex-shrink: 0;
+}
+
+.personal-assistance-button-callnow-img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+/* =========================
+   MEMBERSHIP SECTION
+========================= */
+.membership-section-parent {
+    width: 100%;
+}
+
+/* =========================
+   LEFT CONTENT
+========================= */
+.membership-text-data-span {
+    background: var(--light-green-para);
+    padding: 6px 16px;
+    width: fit-content;
+    font-size: clamp(12px, 1vw, 14px);
+    line-height: 1.2;
+    letter-spacing: 0.03em;
+}
+
+/* =========================
+   MAIN HEADING
+========================= */
+.membership-text-data-heading {
+    font-size: clamp(28px, 3.5vw, 46px);
+    line-height: 1.15;
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+.membership-text-data-para {
+    color: var(--light-para-color);
+    font-size: clamp(14px, 1.1vw, 17px);
+    line-height: 1.5;
+    font-weight: 600; /* Enhanced clarity */
+}
+
+/* =========================
+   BENEFIT CARDS
+========================= */
+.membership-text-card-data-container {
+    background: var(--background-body-color);
+    min-height: 58px;
+    font-size: clamp(12px, 1vw, 14px);
+    line-height: 1.35;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BENEFIT ICON
+========================= */
+.membership-text-card-data-img {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    object-fit: contain;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.membership-text-button-link {
+    width: fit-content;
+    white-space: nowrap;
+}
+
+/* =========================
+   MEMBERSHIP CARD
+========================= */
+.membership-card-container {
+    width: 100%;
+    max-width: 440px;
+    min-height: 270px;
+    aspect-ratio: 1.586 / 1; /* Standard credit card ratio */
+    background: radial-gradient( circle at 100% 45%, rgba(14, 80, 52, 0.45) 0%, transparent 60% ), radial-gradient( circle at 0% 100%, rgba(120, 65, 12, 0.3) 0%, transparent 50% ), linear-gradient( 135deg, #181613 0%, #171c18 45%, #0d2218 80%, #0a1812 100% );
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-sizing: border-box;
+}
+
+/* =========================
+   CROWN ICON
+========================= */
+.membership-card-head-img-container {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    background-color: #F1B810;
+}
+
+/* =========================
+   WELCOME TEXT
+========================= */
+.membership-card-heading-span {
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    color: #8c9490;
+    line-height: 1.2;
+}
+
+.membership-card-heading {
+    font-size: clamp(13px, 1.2vw, 16px);
+    line-height: 1.2;
+}
+
+/* =========================
+   GOLD MEMBER BADGE
+========================= */
+.membership-card-head-span {
+    border: 1px solid #78641a;
+    color: #f0c22b;
+    font-size: clamp(8px, 0.8vw, 10px);
+    padding: 5px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.8px;
+    white-space: nowrap;
+    background: rgba(241, 184, 16, 0.05);
+    line-height: 1;
+}
+
+/* =========================
+   SIM CHIP
+========================= */
+.sim-chip {
+    width: 42px;
+    height: 30px;
+    min-width: 42px;
+    background: linear-gradient( 135deg, #ffe066 0%, #f1b810 100% );
+    border-radius: 6px;
+    position: relative;
+}
+
+    .sim-chip::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: 1px;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.15);
+    }
+
+/* =========================
+   STATS
+========================= */
+.membership-card-card-container {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+}
+
+.membership-card-card-data-span {
+    font-size: clamp(14px, 1.4vw, 20px);
+    line-height: 1.1;
+}
+
+.membership-card-card-data-para {
+    font-size: clamp(9px, 0.8vw, 10px);
+    color: #8c9490;
+    line-height: 1.2;
+}
+
+/* =========================
+   DIVIDER
+========================= */
+.benefit-divider {
+    width: 1px;
+    height: 24px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* =========================
+   COLORS
+========================= */
+.text-yellow {
+    color: #F1B810 !important;
+}
+
+.text-green {
+    color: #00E599 !important;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.membership-card-footer-container {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.membership-card-footer-data-text-span {
+    font-size: 9px;
+    color: #727a76;
+    letter-spacing: 0.8px;
+    line-height: 1.2;
+}
+
+.membership-card-footer-data-year,
+.membership-card-footer-data-text-heading {
+    font-size: clamp(10px, 0.9vw, 12px);
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+/* =========================
+   GET FRESH DEALS
+========================= */
+
+.get-fresh-deals-section-parent {
+    background: var(--background-body-color);
+}
+
+
+/* =========================
+   MAIN CARD
+========================= */
+
+.get-fresh-deals-data-container {
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   ICON
+========================= */
+
+.get-fresh-deals-data-img-container {
+    width: 55px;
+    height: 55px;
+    background: var(--light-green-para);
+    border-radius: 50%;
+}
+
+.get-fresh-deals-data-img {
+    width: 45px;
+    height: 45px;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.get-fresh-deals-data-heading {
+    font-size: clamp(26px, 3vw, 40px);
+    line-height: 1.15;
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.get-fresh-deals-data-span {
+    max-width: 650px;
+    color: var(--light-para-color);
+    font-size: clamp(13px, 1.1vw, 16px);
+    line-height: 1.5;
+}
+
+
+/* =========================
+   EMAIL CONTAINER
+========================= */
+
+.get-fresh-deals-data-email-container {
+    max-width: 600px;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+.get-fresh-deals-data-email-bar {
+    min-height: 45px;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.get-fresh-deals-data-button {
+    min-height: 45px;
+    white-space: nowrap;
+}
+/*.summary {
+    list-style: none;
+}
+
+    .summary::-webkit-details-marker {
+        display: none;
+
+    }*/
+/* =========================
+   FRESH DEALS SECTION
+========================= */
+.get-fresh-deals-section-parent {
+    width: 100%;
+}
+
+.get-fresh-deals-data-container {
+    max-width: 800px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+.get-fresh-deals-data-img {
+    background-color: var(--background-body-color);
+    object-fit: contain;
+}
+
+.get-fresh-deals-data-heading {
+    font-size: clamp(24px, 2.5vw, 36px);
+    line-height: 1.2;
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.get-fresh-deals-data-span {
+    color: var(--light-para-color);
+    font-size: clamp(14px, 1vw, 16px);
+    line-height: 1.5;
+    max-width: 550px;
+}
+
+.get-fresh-deals-data-email-container {
+    max-width: 520px;
+}
+
+.get-fresh-deals-data-email-bar {
+    height: 48px;
+    border-radius: 12px;
+    padding: 0 16px;
+    font-size: 14px;
+    border: 1px solid #e0e0e0;
+}
+
+    .get-fresh-deals-data-email-bar:focus {
+        box-shadow: none;
+        border-color: #a0a0a0;
+    }
+
+
+/* =========================
+   FAQ SECTION
+========================= */
+.faq-section-parent {
+    width: 100%;
+}
+
+/* =========================
+   FAQ LABEL
+========================= */
+.faq-text-span {
+    background: var(--light-green-para);
+    padding: 6px 16px;
+    font-size: clamp(12px, 1vw, 14px);
+    line-height: 1.2;
+    letter-spacing: 0.03em;
+}
+
+/* =========================
+   MAIN HEADING
+========================= */
+.faq-text-heading {
+    font-size: clamp(26px, 3vw, 40px);
+    line-height: 1.15;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+.faq-text-para {
+    color: var(--light-para-color);
+    font-size: clamp(13px, 1.1vw, 16px);
+    line-height: 1.5;
+}
+
+/* =========================
+   FAQ CONTAINER
+========================= */
+.faq-card-container {
+    width: 100%;
+    max-width: 850px;
+}
+
+/* =========================
+   FAQ CARD & DETAILS
+========================= */
+.faq-card-data-question-ans-container {
+    background: var(--background-body-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-card-data-question-container {
+    cursor: pointer;
+    list-style: none; /* Removes default detail arrow */
+}
+
+    .faq-card-data-question-container::-webkit-details-marker {
+        display: none; /* Removes default webkit arrow */
+    }
+
+/* =========================
+   QUESTION
+========================= */
+.faq-card-data-question-summary {
+    font-size: clamp(14px, 1.2vw, 17px);
+    line-height: 1.4;
+    color: #222222;
+}
+
+/* =========================
+   ARROW & ANIMATION
+========================= */
+.faq-icon {
+    flex-shrink: 0;
+    font-size: 14px;
+    transition: transform 0.25s ease;
+}
+
+details[open] .faq-icon {
+    transform: rotate(180deg);
+}
+
+/* =========================
+   ANSWER
+========================= */
+.faq-card-data-question-ans-para {
+    color: var(--light-para-color);
+    font-size: clamp(13px, 1vw, 15px);
+    line-height: 1.65;
+    margin-top: 12px !important;
+}
+/* =========================
+   IN TOUCH SECTION
+========================= */
+.in-touch-section-parent {
+    width: 100%;
+    background: var(--background-body-color);
+}
+
+/* =========================
+   SECTION LABEL
+========================= */
+.in-touch-text-span {
+    background: var(--light-green-para);
+    padding: 6px 16px;
+    font-size: clamp(12px, 1vw, 14px);
+    line-height: 1.2;
+    letter-spacing: 0.03em;
+}
+
+/* =========================
+   MAIN HEADING
+========================= */
+.in-touch-text-heading {
+    font-size: clamp(26px, 3vw, 40px);
+    line-height: 1.15;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+.in-touch-text-para {
+    color: var(--light-para-color);
+    font-size: clamp(13px, 1.1vw, 16px);
+    line-height: 1.5;
+}
+
+/* =========================
+   CONTACT CARD
+========================= */
+.in-touch-card-data-container {
+    min-height: 200px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+    box-sizing: border-box;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+    .in-touch-card-data-container:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+
+/* =========================
+   CARD ICON
+========================= */
+.in-touch-card-data-img {
+    background: var(--dark-to-light-background);
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* =========================
+   CARD HEADING
+========================= */
+.in-touch-card-data-heading {
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: clamp(17px, 1.4vw, 20px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* =========================
+   CARD DESCRIPTION & LINKS
+========================= */
+.in-touch-card-data-para {
+    color: var(--light-para-color);
+    font-size: clamp(13px, 1vw, 14px);
+    line-height: 1.55;
+    font-weight: 600;
+}
+
+/*.in-touch-link {
+    color: inherit;
+    font-weight: 600;
+    transition: opacity 0.2s ease;
+}
+
+    .in-touch-link:hover {
+        opacity: 0.8;
+    }*/

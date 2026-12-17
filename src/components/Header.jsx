@@ -1,10 +1,21 @@
+
 import "../assets/css/Header.css";
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
+import { useSelector } from "react-redux";
 
 function Header() {
   const [search, setSearch] = useState("");
   const [menuOpen, setMenuOpen] = useState(false);
+
+  // Get cart items from Redux
+  const cartItems = useSelector((state) => state.cart.items);
+
+  // Calculate total quantity of products
+  const cartCount = cartItems.reduce(
+    (total, item) => total + item.quantity,
+    0
+  );
 
   return (
     <>
@@ -108,7 +119,11 @@ function Header() {
                   </svg>
 
                   <span className="cart-text-container">Cart</span>
-                  <span className="cart-box-container">0</span>
+
+                  {/* Dynamic Cart Count */}
+                  <span className="cart-box-container">
+                    {cartCount}
+                  </span>
                 </Link>
               </div>
 

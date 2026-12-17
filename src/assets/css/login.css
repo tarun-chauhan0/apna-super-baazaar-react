@@ -1,0 +1,170 @@
+/* =========================
+   LOGIN BANNER SECTION
+========================= */
+.cnt-banner-section {
+    min-height: 160px; /* Provides consistent height structure */
+    background-color: #0f172a; /* Fallback background while image loads */
+}
+
+.log-banner-img {
+    height: 100%;
+    max-height: 200px; /* Increased slightly for visual breathing room */
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Background Image Dark Overlay */
+.overlay-cnt {
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.60) 0%, rgba(15, 23, 42, 0.75) 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Banner Content Formatting */
+.cnt-banner-container {
+    z-index: 2;
+    max-width: 680px;
+}
+
+.cnt-banner-heading {
+    font-size: clamp(22px, 2.8vw, 34px);
+    line-height: 1.25;
+    letter-spacing: -0.5px;
+}
+
+.cnt-banner-para {
+    font-size: clamp(13px, 1.1vw, 15px);
+    color: rgba(255, 255, 255, 0.90);
+    font-weight: 400;
+}
+
+/* Subtle Shadow to Crisp Up Text Edges */
+.text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+/*breadcrumb*/
+
+
+.breadcrumb-container a {
+    background: var(--dark-to-light-textcolor);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-decoration: none;
+}
+
+.breadcrumb-container span {
+    color: var(--light-para-color);
+}
+
+
+
+/* =========================
+   LOGIN CARD SECTION
+========================= */
+.log-card-section {
+    background-color: var(--background-body-color, #f8fafc);
+}
+
+.log-card-img-wrapper {
+    min-height: 440px;
+}
+
+/* Image Tint Overlay for Visual Contrast */
+.log-card-overlay {
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.65) 0%, rgba(15, 23, 42, 0.85) 100%);
+    z-index: 1;
+}
+
+/* Overlay Text Styling */
+.log-card-text-heading {
+    font-size: clamp(24px, 2.5vw, 36px);
+    line-height: 1.2;
+}
+
+.log-card-text-para {
+    font-size: clamp(13.5px, 1.1vw, 15px);
+    color: rgba(255, 255, 255, 0.88);
+}
+
+/* Form Typography & Focus States */
+.log-card-link-input-data-label {
+    font-size: 14px;
+    color: #334155;
+}
+
+.log-card-link-input-data-input {
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 14.5px;
+    border: 1px solid #cbd5e1;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .log-card-link-input-data-input:focus {
+        border-color: var(--dark-green, #16a34a);
+        box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+    }
+
+/* Links & Primary Button */
+.forgot-pass-link,
+.signin-text-link {
+    color: var(--dark-green, #16a34a);
+}
+
+    .forgot-pass-link:hover,
+    .signin-text-link:hover {
+        color: var(--dark-green-hover, #15803d);
+        text-decoration: underline !important;
+    }
+
+.login-button {
+    background: var(--dark-to-light-background, #16a34a);
+    color: #ffffff;
+    font-size: 15px;
+    height: 46px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+    .login-button:hover {
+        background: var(--dark-green, #15803d);
+        transform: translateY(-1px);
+    }
+
+/* Divider Lines & Social Buttons */
+.division-or-container .line {
+    height: 1px;
+    background-color: #e2e8f0;
+}
+
+.division-or {
+    font-size: 12px;
+    font-weight: 600;
+    color: #94a3b8;
+}
+
+/*.sing-with-google-link {
+    background-color: #ffffff;
+    color: #334155;
+    border-color: #e2e8f0 !important;
+    transition: background-color 0.2s ease;
+}
+
+    .sing-with-google-link:hover {
+        background-color: #f8fafc;
+    }*/
+
+/* Preserved JS Error Spans */
+.log-card-link-input-data-container span {
+    color: #dc2626;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 2px;
+}
+
+.show-error {
+    color: #16a34a;
+    font-size: 15px;
+    font-weight: 600;
+}

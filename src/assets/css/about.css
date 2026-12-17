@@ -1,0 +1,403 @@
+/* =========================
+   HERO SECTION (NO MEDIA QUERIES)
+========================= */
+
+.a-hero-section {
+    position: relative;
+    min-height: clamp(550px, 80vh, 750px);
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Dark Overlay for Text Contrast */
+.a-hero-overlay {
+    background: linear-gradient( 135deg, rgba(0, 0, 0, 0.70) 0%, rgba(0, 0, 0, 0.45) 50%, rgba(0, 0, 0, 0.20) 100% );
+    z-index: 1;
+}
+
+/* =========================
+   FLUID TYPOGRAPHY
+========================= */
+.a-hero-heading {
+    /* Fluid font size: Minimum 24px, preferred 4vw, maximum 48px */
+    font-size: clamp(24px, 4vw, 48px);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+.a-hero-heading-two {
+    color: #22c55e;
+    background: linear-gradient(90deg, #4ade80 0%, #22c55e 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: inline-block;
+}
+
+.a-hero-para {
+    /* Fluid paragraph: Minimum 13px, preferred 1.1vw, maximum 16px */
+    font-size: clamp(13px, 1.1vw, 16px);
+    line-height: 1.5;
+    opacity: 0.92;
+}
+
+.a-hero-para-brand {
+    color: #4ade80;
+    font-weight: 700;
+}
+
+/* =========================
+   HERO CARDS
+========================= */
+.a-hero-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+    .a-hero-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
+    }
+
+.a-hero-card-img {
+    background: var(--dark-to-light-background, #0d5235);
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.a-hero-card-span {
+    font-size: clamp(15px, 1.1vw, 18px);
+    color: #111827;
+    line-height: 1.25;
+}
+
+.a-hero-card-para {
+    font-size: clamp(12.5px, 0.9vw, 14px);
+    line-height: 1.45;
+    color: #4b5563;
+}
+
+/*breadcrumb*/
+
+
+    .breadcrumb-container a {
+        background: var(--dark-to-light-textcolor);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        text-decoration: none;
+
+    }
+    .breadcrumb-container span {
+        color: var(--light-para-color);
+    }
+
+
+
+        /* =========================
+   OUR STORY SECTION
+========================= */
+        .story-section {
+            width: 100%;
+            background: var(--background-body-color, #ffffff);
+        }
+
+.story-img {
+    aspect-ratio: 4 / 3;
+    max-height: 440px;
+}
+
+/* Section Header Badge */
+.story-text-span {
+    background: var(--light-green-para, #dcfce7);
+    font-size: clamp(11px, 0.9vw, 13px);
+    letter-spacing: 0.05em;
+    color: #0d5235;
+}
+
+/* Headings & Text */
+.story-text-heading {
+    font-size: clamp(26px, 3vw, 38px);
+    line-height: 1.2;
+    color: #111827;
+}
+
+.story-text-para {
+    font-size: clamp(14px, 1vw, 16px);
+    line-height: 1.6;
+    color: var(--light-para-color, #4b5563);
+}
+
+/* Benefit Cards & Icons */
+.story-icon-wrapper {
+    width: 40px;
+    height: 40px;
+    background: #dcfce7;
+}
+
+.story-text-card-text-span {
+    font-size: clamp(13px, 0.95vw, 15px);
+    color: #111827;
+    line-height: 1.2;
+}
+
+.story-text-card-text-para {
+    font-size: clamp(12px, 0.85vw, 13px);
+    color: #6b7280;
+    line-height: 1.3;
+}
+
+
+
+/* =========================
+   WHY CHOOSE US SECTION
+========================= */
+.choose-section-parent {
+    width: 100%;
+/*    background: var(--background-body-color, #f9fafb);*/
+}
+
+.choose-text-span {
+    background: var(--light-green-para, #dcfce7);
+    padding: 6px 16px;
+    font-size: clamp(11px, 0.9vw, 13px);
+    letter-spacing: 0.05em;
+    color: #0d5235;
+}
+
+.choose-heading {
+    font-size: clamp(26px, 3vw, 38px);
+    line-height: 1.2;
+    color: #111827;
+}
+
+.choose-subheading {
+    font-size: clamp(14px, 1vw, 16px);
+    color: #4b5563;
+}
+
+/* =========================
+   FEATURE CARDS
+========================= */
+.choose-card {
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+    .choose-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08) !important;
+    }
+
+.choose-icon-wrapper {
+    width: 44px;
+    height: 44px;
+    background: #dcfce7;
+}
+
+.choose-card-heading {
+    font-size: clamp(15px, 1vw, 17px);
+    color: #111827;
+    line-height: 1.3;
+}
+
+.choose-card-para {
+    font-size: clamp(12.5px, 0.85vw, 14px);
+    line-height: 1.5;
+    color: #6b7280;
+}
+
+
+
+/* =========================
+   OUR MISSION SECTION
+========================= */
+.mission-section-parent {
+    width: 100%;
+    background: var(--background-body-color);
+}
+
+.mission-text-span {
+    background: var(--light-green-para);
+    font-size: clamp(11px, 0.9vw, 13px);
+    letter-spacing: 0.05em;
+    color: #0d5235;
+}
+
+.mission-heading {
+    font-size: clamp(26px, 3vw, 38px);
+    line-height: 1.2;
+    color: #111827;
+}
+
+.mission-para {
+    font-size: clamp(14px, 1vw, 16px);
+    line-height: 1.6;
+    color: var(--light-para-color, #4b5563);
+}
+
+.mission-img {
+    aspect-ratio: 4 / 3;
+    max-height: 420px;
+    object-fit:cover;
+}
+/* =========================
+   OUR VISION SECTION
+========================= */
+.vision-section-parent {
+    width: 100%;
+    background: var(--background-body-color);
+}
+
+.vision-text-span {
+    background: var(--light-green-para);
+    font-size: clamp(11px, 0.9vw, 13px);
+    letter-spacing: 0.05em;
+    color: #0d5235;
+}
+
+.vision-heading {
+    font-size: clamp(26px, 3vw, 38px);
+    line-height: 1.2;
+    color: #111827;
+}
+
+.vision-para {
+    font-size: clamp(14px, 1vw, 16px);
+    line-height: 1.6;
+    color: var(--light-para-color, #4b5563);
+}
+
+.vision-img {
+    aspect-ratio: 4 / 3;
+    max-height: 420px;
+}
+ /* =========================
+   OUR IMPACT SECTION
+========================= */
+.impact-section-parent {
+    width: 100%;
+
+}
+
+.impact-text-span {
+    background: var(--light-green-para);
+    font-size: clamp(11px, 0.9vw, 13px);
+    letter-spacing: 0.05em;
+    color: #0d5235;
+}
+
+.impact-heading {
+    font-size: clamp(26px, 3vw, 38px);
+    line-height: 1.2;
+    color: #111827;
+}
+
+.impact-subheading {
+    font-size: clamp(14px, 1vw, 16px);
+    color: #4b5563;
+}
+
+/* =========================
+   STAT CARDS
+========================= */
+.impact-card {
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+    .impact-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08) !important;
+    }
+
+.impact-icon-wrapper {
+    width: 44px;
+    height: 44px;
+    background: var(--dark-to-light-background);
+}
+
+.impact-card-span {
+    font-size: clamp(24px, 2.2vw, 36px);
+    color: #0d5235;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.impact-card-para {
+    font-size: clamp(13px, 0.9vw, 15px);
+    line-height: 1.4;
+    color: #4b5563;
+    font-weight: 500;
+}
+/*.shopping-section {
+    background: var(--background-body-color);
+}*/
+/* =========================
+   CTA SHOPPING BANNER
+========================= */
+.shopping-container {
+    background: var(--dark-to-light-textcolor, linear-gradient(135deg, #0d5235 0%, #10b981 100%));
+    position: relative;
+    overflow: hidden;
+}
+
+.shopping-heading {
+    font-size: clamp(24px, 3vw, 36px);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+.shopping-para {
+    font-size: clamp(14px, 1.1vw, 17px);
+    line-height: 1.5;
+    max-width: 600px;
+}
+
+/* Button Styling */
+/*.shopping-button {
+    background-color: #ffffff;
+    color: #0d5235;
+    font-size: clamp(14px, 1vw, 16px);
+    transition: all 0.25s ease-in-out;
+    border: none;
+    text-decoration: none;
+}
+
+    .shopping-button:hover {
+        background-color: #f3f4f6;
+        color: #042f1d;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+    }
+
+    .shopping-button svg {
+        transition: transform 0.2s ease;
+    }
+
+    .shopping-button:hover svg {
+        transform: translateX(4px);
+    }*/
+/*.shopping-heading {
+   color:white;
+}*/
+/*@media (max-width:992px) {
+    .a-hero-section {
+        height: 700px
+    }
+
+    .a-hero-container {
+        height: 700px;
+    }
+}
+
+    @media (max-width:600px) {
+        .a-hero-section {
+            height: 800px
+        }
+
+        .a-hero-container {
+            height: 800px;
+        }
+    }*/
