@@ -207,7 +207,7 @@ function Home() {
             </p>
 
             <div className="hero-section-button-container d-flex flex-wrap align-items-center gap-3" data-aos="fade-right" data-aos-delay="900">
-              <a className="hero-section-button-startshopping-link btn-first d-inline-flex align-items-center justify-content-center px-4 rounded-3 fw-semibold text-decoration-none" href="#">
+              <a className="hero-section-button-startshopping-link btn-first d-inline-flex align-items-center justify-content-center px-4 rounded-3 fw-semibold text-decoration-none" href="/Shop">
                 Start Shopping →
               </a>
               <a className="hero-section-button-viewoffer-link btn-second d-inline-flex align-items-center justify-content-center px-4 rounded-3 fw-semibold text-decoration-none" href="#">
@@ -315,7 +315,7 @@ function Home() {
             <a
               id={`category-section-card-${item.id}`}
               className="category-section-card-link premium-card shadow-sm bg-white rounded-4 overflow-hidden d-flex flex-column justify-content-between text-decoration-none h-100"
-              href="#"
+              href="/Shop"
             >
 
               <div className="category-img-container overflow-hidden">

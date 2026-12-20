@@ -58,13 +58,20 @@
    CATEGORY FILTER BAR
 ========================= */
 .pro-name-container {
-    scrollbar-width: none; /* Hide scrollbars on Firefox */
-    -ms-overflow-style: none; /* Hide scrollbars on IE/Edge */
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
 }
 
-    .pro-name-container::-webkit-scrollbar {
-        display: none; /* Hide scrollbars on Chrome/Safari */
-    }
+.pro-name-container::-webkit-scrollbar {
+    display: none;
+}
 
 .pro-name-link {
     text-decoration: none;
@@ -77,6 +84,7 @@
     font-size: clamp(13px, 0.95vw, 15px);
     border: 1px solid transparent;
     transition: all 0.25s ease;
+        flex: 0 0 auto;
 }
 
     /* Hover State */

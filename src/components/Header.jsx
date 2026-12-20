@@ -72,31 +72,50 @@ function Header() {
               </div>
             </div>
 
-            {/* Navigation */}
-            <div className={`link-container ${menuOpen ? "show-menu" : ""}`}>
-              <div className="links">
-                <NavLink to="/" className="links-all-data center">
-                  Home
-                </NavLink>
+           {/* Navigation */}
+        <div className={`link-container ${menuOpen ? "show-menu" : ""}`}>
+          <div className="links">
+            <NavLink
+             to="/"
+             className="links-all-data center"
+             onClick={() => setMenuOpen(false)}
+            >
+             Home
+            </NavLink>
 
-                <NavLink to="/about" className="links-all-data center">
-                  About Us
-                </NavLink>
+            <NavLink
+            to="/about"
+            className="links-all-data center"
+           onClick={() => setMenuOpen(false)}
+            >
+            About Us
+          </NavLink>
 
-                <NavLink to="/shop" className="links-all-data center">
-                  Shop
-                </NavLink>
+          <NavLink
+          to="/shop"
+          className="links-all-data center"
+          onClick={() => setMenuOpen(false)}
+          >
+          Shop
+         </NavLink>
 
-                <NavLink to="/contact" className="links-all-data center">
-                  Contact Us
-                </NavLink>
+         <NavLink
+         to="/contact"
+         className="links-all-data center"
+         onClick={() => setMenuOpen(false)}
+         >
+         Contact Us
+        </NavLink>
 
-                <NavLink to="/login" className="links-all-data center">
-                  Login
-                </NavLink>
-              </div>
-            </div>
-
+        <NavLink
+        to="/login"
+        className="links-all-data center"
+        onClick={() => setMenuOpen(false)}
+        >
+        Login
+       </NavLink>
+       </div>
+     </div>
             {/* Cart and Menu */}
             <nav className="menu-bar-section">
               <div className="cart-container center">

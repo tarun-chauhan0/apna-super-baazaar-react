@@ -555,11 +555,11 @@
     }
 
         /* Open state */
-        .links.active {
-            opacity: 1;
-            visibility: visible;
-            transform: translateY(0);
-        }
+      .link-container.show-menu .links {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
 
     .links-all-data {
         display: flex;
