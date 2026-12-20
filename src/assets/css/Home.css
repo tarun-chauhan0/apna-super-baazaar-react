@@ -614,7 +614,7 @@
 .feedback-card-data-lower-data-para {
     color: var(--light-para-color);
     font-size: clamp(11px, 0.9vw, 13px);
-    line-weight: 600;
+    font-weight: 600;
 }
 /* =========================
    PERSONAL ASSISTANCE
